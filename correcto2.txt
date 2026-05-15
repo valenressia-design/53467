@@ -1,0 +1,3 @@
+output("Iniciando prueba...");
+valor = 100;
+output("Fin de la ejecucion");

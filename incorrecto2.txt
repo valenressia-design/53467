@@ -1,0 +1,2 @@
+imprimir("Esto no existe en la gramatica");
+y = 20;

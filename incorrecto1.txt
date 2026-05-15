@@ -1,0 +1,2 @@
+x = 10
+output("Falla por falta de semicolon")

@@ -1,0 +1,3 @@
+usuario = "Alumno";
+nota = 10;
+output("Procesado con exito");
